@@ -13,7 +13,11 @@ I am a **Full Stack Engineer** specializing in the **.NET ecosystem**, high-perf
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://distribuidoralionel.com.ar/">Distribuidora Lionel</a></h3>
+      <a href="https://distribuidoralionel.com.ar/"><img src="assets/distribuidoralionel.gif" alt="A tour of Distribuidora Lionel's wholesale catalog" width="100%" /></a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://www.howcommitted.com/">howcommitted</a></h3>
       <a href="https://www.howcommitted.com/"><img src="assets/howcommitted.gif" alt="A contribution history playing back in howcommitted" width="100%" /></a>
       <p><a href="https://github.com/P4TTT0/howcommitted">View repository →</a></p>
